@@ -1,0 +1,134 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f4eee8;
+    color:#3b281e;
+}
+
+.container{
+    color: rgb(63, 5, 5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+    
+
+h1{
+    grid-column: 1/ -1;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #603c28;
+}
+
+.container p{
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+
+.livro{
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 0 10px gray;
+    text-align: center;
+}
+
+.livro h3{
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: #603c28;
+    margin-bottom: 15px;
+}
+
+.livro img{
+    width: 250px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.colecao{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+    flex-wrap: nowrap;
+    scroll-behavior: smooth;
+}
+
+.colecao .livro{
+    flex: 0 0 250px;
+    width: 250px;
+}
+
+.colecao h2{
+    grid-column: 1/ -1;
+    text-align: center;
+}
+
+
+.categoria1{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+    padding: 30px;
+}
+
+.categoria2{
+   display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+    padding: 30px;      
+}
+
+.categoria3{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+    padding: 30px;     
+}
+
+.categoria4{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 10px;
+    padding: 30px;     
+}
+
+.categoria1 h2,
+.categoria2 h2,
+.categoria3 h2,
+.categoria4 h2{
+    display: block;
+    width: 100%;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+
+.btn-detalhes{
+    display: block;
+    margin-top: auto;
+    padding: 12px;
+    background-color: #96502f;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 7px;
+}
+
+.btn-comprar{
+    display: block;
+    margin-top: 10px;
+    padding: 12px;
+    color: #d4af37;
+    border-radius: 7px;
+}
