@@ -1,8 +1,8 @@
 body{
     background: linear-gradient(
         135deg,
-        #141414,
-        #4b4b4a
+        #2a190f,
+        #dcc4ad
     );
 
     font-family: Arial;
@@ -52,3 +52,183 @@ button{
     border: none;
     border-radius: 8px;
 }
+
+/* PÁGINA DE DESCRIÇÃO */
+
+body.pagina-descricao {
+    background-color: #F8F3EA;
+    color: #432617;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+/* Título */
+.pagina-descricao h1 {
+    text-align: center;
+    color: #45210f;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* Esconder todas as descrições */
+.pagina-descricao .descricao-livro {
+    display: none;
+}
+
+/* Mostrar somente o livro selecionado */
+.pagina-descricao .descricao-livro:target {
+    display: block;
+    background-color: #FFFFFF;
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    border-left: 6px solid #060606;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+}
+
+/* Título do livro */
+.pagina-descricao h2 {
+    color: #4e2a17;
+    font-size: 27px;
+    margin-top: 0;
+}
+
+/* Texto */
+.pagina-descricao p {
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #55483F;
+}
+
+/* Botão voltar */
+.pagina-descricao .voltar {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 13px 25px;
+    background-color: #965D43;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* ORGANIZAÇÃO DA PÁGINA DE DESCRIÇÃO */
+
+body.pagina-descricao {
+    background-color: #F8F3EA;
+    min-height: 100vh;
+    padding: 35px 20px;
+    box-sizing: border-box;
+}
+
+/* Título principal */
+.pagina-descricao h1 {
+    text-align: center;
+    color: #4b2a18;
+    font-size: 34px;
+    margin: 10px 0 45px;
+    width: 100%;
+}
+
+/* Cartão da descrição */
+.pagina-descricao .descricao-livro:target {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    box-sizing: border-box;
+    margin: 0 auto 25px;
+    padding: 40px 45px;
+    background-color: #FFFDFA;
+    border-left: 6px solid #7d4b30;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(70, 45, 30, 0.12);
+}
+
+/* Nome do livro */
+.pagina-descricao .descricao-livro h2 {
+    color: #53301f;
+    font-size: 29px;
+    text-align: center;
+    margin: 0 0 25px;
+}
+
+/* Texto */
+.pagina-descricao .descricao-livro p {
+    color: #55483F;
+    font-size: 18px;
+    line-height: 1.9;
+    text-align: justify;
+    margin: 0;
+}
+
+/* Botão voltar */
+.pagina-descricao .voltar {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 14px 30px;
+    background-color: #A66A4C;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.pagina-descricao .voltar:hover {
+    background-color: #704832;
+}
+
+/* Adaptação para telas menores */
+@media (max-width: 600px) {
+    body.pagina-descricao {
+        padding: 20px 12px;
+    }
+
+    .pagina-descricao .descricao-livro:target {
+        padding: 25px 20px;
+    }
+
+    .pagina-descricao h1 {
+        font-size: 27px;
+    }
+
+    .pagina-descricao .descricao-livro h2 {
+        font-size: 23px;
+    }
+}
+
+/* Alinhamento do título e do cartão */
+
+body.pagina-descricao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.pagina-descricao h1 {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    margin: 10px auto 25px;
+    color: #4a382e;
+    font-size: 32px;
+}
+
+.pagina-descricao .descricao-livro:target {
+    width: 100%;
+    max-width: 1000px;
+    min-height: 300px;
+    box-sizing: border-box;
+    margin: 0 auto 20px;
+}
+
+.pagina-descricao .voltar {
+    margin: 15px auto;
+}
+
+
